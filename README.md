@@ -70,7 +70,7 @@ The dataset (`train.csv`) contains sales information such as:
 1. Clone the repository:
 
 ```bash
-git clone
+git clone https://github.com/singhjiya456789/sales-analysis.git
 ```
 
 2. Install required libraries:
@@ -82,7 +82,7 @@ pip install pandas numpy matplotlib
 3. Run the Python file:
 
 ```bash
-python analysis.py
+python main.py
 ```
 
 ---
@@ -90,8 +90,6 @@ python analysis.py
 ## 📌 Future Improvements
 
 - Add interactive dashboard using Streamlit
-- Include more advanced visualizations
-- Perform predictive sales analysis
 
 ---
 
